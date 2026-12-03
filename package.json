@@ -1,0 +1,1 @@
+{ "name": "openly-helper", "version": "1.0.0", "private": true, "main": "server.js", "scripts": { "start": "node server.js" }, "dependencies": { "playwright": "1.49.1" }, "engines": { "node": ">=18" } }

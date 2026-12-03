@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: openly-helper
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: LOW_MEMORY
+        value: "1"
+      - key: NODE_OPTIONS
+        value: --max-old-space-size=160
+      - key: CAPTURE_KEY
+        sync: false
